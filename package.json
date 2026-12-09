@@ -1,6 +1,6 @@
 {
   "name": "korean-video-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "동영상에서 MP3와 미리보기 이미지를 뽑고 글에서 워드클라우드를 만드는 Node.js 라이브러리 | Extract MP3 audio and preview images from video and build word clouds from text.",
   "keywords": [
     "korean",
